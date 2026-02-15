@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FunctionApp/FunctionApp.csproj" />
+  <Project Path="Models/Models.csproj" />
+  <Project Path="Repositories/Repositories.csproj" Id="3b317012-edba-40fb-8cf9-3b6d008958f5" />
+</Solution>
